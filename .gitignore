@@ -1,0 +1,18 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+env/
+
+# SQLite DB
+*.db
+instance/
+
+# VSCode
+.vscode/
+
+# Flask/Migrations cache
+migrations/__pycache__/
+
